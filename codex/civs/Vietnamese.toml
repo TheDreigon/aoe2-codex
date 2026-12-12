@@ -11,7 +11,7 @@ ideas = [
   "N3: A Champa civ (c. 192–1471, Panduranga to 1832), the rival of Đại Việt and Angkor, which could take back the Sanskrit name Chatras.",
 ]
 contested = [
-  "The name: the state called itself Đại Cồ Việt from 968 and Đại Việt from 1054, and ‘Việt Nam’ became the official name only in 1804 (the term occurs earlier in literary use). English scholarship writes the history of the state and its people as Vietnamese history (Taylor 2013; Whitmore 1985; Kelley 2005), so the civ keeps the name Vietnamese (RULES 6.16.15), with Đại Việt as the entity of the profile.",
+  "The name: the state called itself Đại Cồ Việt from 968 and Đại Việt from 1054 (Đại Ngu under the Hồ, 1400–07), and ‘Việt Nam’ became the official name only in 1804 (the term occurs earlier in literary use). English scholarship writes the history of the state and its people as Vietnamese history (Taylor 2013; Whitmore 1985; Kelley 2005), so the civ keeps the name Vietnamese (RULES 6.16.15), with Đại Việt as the entity of the profile.",
   "The historicity of the Hùng kings and Văn Lang: the Đông Sơn culture versus traditions elaborated in the 14th–15th centuries (Kelley 2005).",
   "Where Vietnamese firearms came from and which way the technique flowed: the Ming shi, compiled under the Qing (1739), credits the Ming’s ‘divine-engine’ guns to the conquest of Jiaozhi, while Sun Laichen (2003, 2006) argues that the main flow ran from China to Đại Việt. Either way, what reached the Ming came by conquest and capture, not as a gift.",
   "Guns on the water: in 1390 at Hải Triều the Cham king Chế Bồng Nga came with more than a hundred war boats to observe the Vietnamese army, and Trần Khát Chân had his guns fire together at the boat a defector pointed out, killing him (Đại Việt sử ký toàn thư; Sun Laichen 2003), the first recorded Vietnamese use of guns. The chronicle does not say whether the Vietnamese guns were fired from boats or from the bank, and the sources used for this design document no gun-armed Đại Việt warship inside the window. RULES 6.16.1 admits a special warship only where the type is documented, so the Cannon Galleon line is removed, as in the Burmese and Khmer designs; it can return if a source shows guns aboard Vietnamese warships (for example in the Hồ or Lê fleets).",
@@ -25,7 +25,7 @@ contested = [
 open_questions = []
 
 [profile]
-entity = "Đại Việt (Đại Cồ Việt from 968, Đại Việt from 1054): the Ngô, Đinh, Early Lê, Lý, Trần, Hồ and Later Lê states of the Việt (Kinh)"
+entity = "Đại Việt (Đại Cồ Việt from 968, Đại Việt from 1054; Đại Ngu under the Hồ, 1400–07): the Ngô, Đinh, Early Lê, Lý, Trần, Hồ and Later Lê states of the Việt (Kinh)"
 region = "Red River delta and northern Vietnam, expanding south at the expense of Champa"
 window = "938–1527 (core 1009–1497)"
 sources = [
@@ -68,8 +68,8 @@ kind = "military"
 level = 1
 change = "kept"
 precedent = "Conscription free (Vietnamese)"
-basis = "Đại Việt kept rotating peasant-soldiers who farmed between turns of service, the system later historians call ngụ binh ư nông (see contested): in 1429 Lê Lợi sent 250,000 men back to the fields and kept 100,000, who served in five rotating shifts (Đại Việt sử ký toàn thư). The Trần mobilised the whole country against the Mongols: the elders of the Diên Hồng conference (1284) voted to fight, and soldiers tattooed ‘Sát Thát’ (‘kill the Tatars’) on their arms."
-relevance = "Mass mobilisation of a peasant army defeated the Mongols three times and expelled the Ming; rotating service kept that army in being."
+basis = "Đại Việt kept rotating peasant-soldiers who farmed between turns of service, the system later historians call ngụ binh ư nông (see contested): in 1427 Lê Lợi promised to send 250,000 men back to the fields and keep 100,000 under arms once the Ming-held citadel of Đông Quan (Thăng Long) was taken, and in 1429 he divided the guard troops of the five circuits into five shifts, one on duty and four farming (Đại Việt sử ký toàn thư). The Trần mobilised the whole country against the Mongols: the elders summoned to the Diên Hồng palace in the 12th lunar month of 1284 (early 1285) all answered ‘fight’, and soldiers tattooed ‘Sát Thát’ (‘kill the Tatars’) on their arms."
+relevance = "Mass mobilisation of a peasant army outlasted three Mongol invasions (1258, 1285, 1287–88), defeating the last two, and expelled the Ming; rotating service kept that army in being."
 
 [[bonus]]
 text = "Ships move +10% faster"

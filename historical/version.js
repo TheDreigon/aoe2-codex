@@ -4,7 +4,7 @@
     XMLHttpRequest.prototype.open = function (method, url) {
         const args = Array.prototype.slice.call(arguments);
         if (typeof url === 'string' && url.indexOf('data/') === 0) {
-            args[1] = url + (url.indexOf('?') < 0 ? '?' : '&') + 'v=95e0fc95a216';
+            args[1] = url + (url.indexOf('?') < 0 ? '?' : '&') + 'v=8d34ab030b9a';
         }
         return open.apply(this, args);
     };
