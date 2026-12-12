@@ -20,14 +20,14 @@ contested = [
   "Classic warfare: largely ritual and elite, or often destructive (the burning of Witzna in 697; Wahl et al. 2019).",
   "Late Classic population size in the light of LiDAR (Canuto et al. 2018).",
   "The extent and form of lowland wetland fields (raised, or ditched and drained), debated since the radar-based overestimates of the 1980s (Pope & Dahlin 1989; Beach et al. 2009); the field complexes of northern Belize are well documented (Beach et al. 2019).",
-  "Periodisation: the Late Classic is usually dated c. 600–900 and the Postclassic from c. 900–1000, but where the Postclassic ends is a convention, since the conquest came piecemeal: the K'iche' fell in 1524, where the window ends, northern Yucatán in 1527–1546 and the Itza of Nojpetén only in 1697.",
+  "Periodisation: the Late Classic is usually dated c. 600–900 and the Postclassic from c. 900–1000, but where the Postclassic ends is a convention, since the conquest came piecemeal: the K'iche' fell in 1524, where the window ends, northern Yucatán in 1527–1547 and the Itza of Nojpetén only in 1697.",
   "The Eagle Warrior line: the eagle order is Nahua; Maya eagle and jaguar warriors appear at Chichén Itzá (Platform of the Eagles and Jaguars, Postclassic, with central Mexican influence). Kept as plausible (tech-tree audit), with Holcans as a Yucatec-Nahua hybrid. Decision: the Militia-line and the Eagle line keep their game names, since N1 renames a shared item only where a period term names the same function (RULES 6.16.15).",
 ]
 open_questions = []
 
 [profile]
 entity = "The Maya kingdoms and city-states: the Classic lowland kingdoms (Tikal, Calakmul, Caracol, Copán, Palenque and others) and the Postclassic polities of Yucatán and the highlands (Chichén Itzá, Mayapán, the Yucatec provinces, the K'iche' and Kaqchikel kingdoms)"
-region = "Yucatán Peninsula, Petén, Chiapas, Tabasco, Belize, Guatemala, western Honduras and El Salvador"
+region = "Yucatán Peninsula, Petén, Chiapas, Tabasco, Belize, Guatemala, western Honduras and western El Salvador"
 window = "500–1524 (the Classic kingdoms and the Postclassic, to the Spanish conquest of the K'iche', 1524, a terminal event soon after 1500 as RULES 6.16.17 allows; core 500–1500; nothing in the design originates after 1500, the generic skeleton items of RULES 6.16.2 aside)"
 sources = [
   "Diego de Landa, Relación de las cosas de Yucatán (c. 1566)",
@@ -167,7 +167,7 @@ level = 2
 change = "new"
 precedent = "Town Centers and Docks +100% HP and work +5/10/15/20% faster in Dark/Feudal/Castle/Imperial Age (Persians), narrowed to Town Centers at the Castle Age rate (+15%), the age in which the tech is researched. No existing unique tech renders a form of government of this kind. The Armenians', Bengalis' and Bohemians' designs use the same pattern at +10% for their capitals; the Castle Age rate also keeps divine kingship from reading as a copy of them (RULES 6.7)."
 basis = "Classic Maya kingdoms were ruled by ‘holy lords’ (k'uhul ajaw) from palace and acropolis complexes at the heart of each city, such as the Central Acropolis of Tikal and the Palace of Palenque; the king led in war, performed the calendar rituals, commissioned temples and stelae and drew labour and tribute from his polity (Martin & Grube 2008; Martin 2020). Stronger and busier Town Centers render the royal seat as the hub of the city-state. Divine kingship is a state institution, so it is the Town Center tech (RULES 6.2)."
-relevance = "Divine kingship organised Classic Maya politics, war and building, and its crisis brought down the Classic kingdoms (c. 750–950)."
+relevance = "Divine kingship organised Classic Maya politics, war and building, and its crisis was one of the debated causes of the fall of the Classic kingdoms (c. 750–950)."
 contested = "Postclassic Yucatán was ruled by councils of lineage lords rather than divine kings (the joint government of Mayapán; the provincial lords, halach uinic and batab, of Landa's time); the tech renders the Classic institution."
 
 [tree]

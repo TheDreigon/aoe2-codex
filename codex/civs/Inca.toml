@@ -32,7 +32,7 @@ open_questions = []
 [profile]
 entity = "Tawantinsuyu, the state ruled by the Inca lineage of Cusco"
 region = "The Andes from southern Colombia to the Maipo–Cachapoal (traditionally the Maule): Peru, Ecuador, Bolivia, northern and central Chile and north-west Argentina"
-window = "1400–1533 (expansion of the Tawantinsuyu to Atahualpa's execution, with its core in the expansion and reforms of Pachacuti and Thupa Inca in the 15th century: from c. 1400 on radiocarbon dates, or 1438 in Rowe's chronology, to Thupa Inca's death, 1493 in Rowe's; kingdom of Cusco from c. 1200; Vilcabamba until 1572)"
+window = "1400–1533 (expansion of the Tawantinsuyu to Atahualpa's execution, with its core in the expansion and reforms of Pachacuti and Thupa Inca in the 15th century: from the start of the expansion, under way by c. 1400 on radiocarbon dates or begun in 1438 in Rowe's chronology, to Thupa Inca's death, 1493 in Rowe's; kingdom of Cusco from c. 1200; Vilcabamba until 1572)"
 sources = [
   "Francisco de Xerez, Verdadera relación de la conquista del Perú (Seville, 1534)",
   "Juan de Betanzos, Suma y narración de los Incas (1551)",
@@ -56,6 +56,9 @@ sources = [
   "María Rostworowski, ‘Mercaderes del valle de Chincha en la época prehispánica’ (1970)",
   "Bruce Owen, ‘The economy of metal and shell wealth goods’, in T. N. D'Altroy & C. A. Hastorf (eds.), Empire and Domestic Economy (2001)",
   "Heather Lechtman, ‘The Inka, and Andean metallurgical tradition’, in R. L. Burger, C. Morris & R. Matos Mendieta (eds.), Variations in the Expression of Inka Power (2007)",
+  "John H. Rowe, ‘Absolute chronology in the Andean area’, American Antiquity 10 (1945)",
+  "Dennis E. Ogburn, ‘Reconceiving the chronology of Inca imperial expansion’, Radiocarbon 54 (2012)",
+  "Erik J. Marsh, Ray Kidd, Dennis Ogburn & Víctor Durán, ‘Dating the expansion of the Inca empire: Bayesian models from Ecuador and Argentina’, Radiocarbon 59 (2017)",
 ]
 
 [[bonus]]
@@ -150,7 +153,7 @@ effect = "Infantry and Villagers move +10% faster"
 level = 2
 change = "new"
 precedent = "Infantry moves +10% faster (Squires) and Villagers move +5% faster in Dark Age, +10% faster starting in Feudal Age (Berbers): one effect type, movement speed, applied to both targets at +10%. With Squires, Inca infantry moves about +21% faster (1.10 × 1.10), within the game's ceiling for the infantry class (RULES 6.16.11): the game's Lithuanian Spearman-line (+10%) reaches the same with Squires, and the game's Muisca Champi Warriors about +26% with Herbalism and Squires. It is slightly faster than the infantry of the game's Celts (+15/+20% in the Castle/Imperial Age, without Squires), whose bonus the Gaels' design keeps. No existing unique tech renders a road system (Grand Trunk Road has a road's name but a gold effect)."
-basis = "The Qhapaq Ñan, a network of some 30,000–40,000 km of roads with stairways, suspension bridges and waystations (tampu) about a day's walk apart, moved armies, mit'a labourers and llama caravans across the empire (Hyslop 1984; Cieza de León). Built mainly under Pachacuti and Thupa Inca, and incorporating older Wari and Chimú roads (Hyslop 1984), it is the state infrastructure of the empire (RULES 6.2: state). Faster infantry and villagers render the roads; the relay runners (chaski) are an N2 idea (see ideas). Villager speed is not also given as a passive bonus, so the roads are not counted twice."
+basis = "The Qhapaq Ñan, a network of at least 23,000 km of recorded roads (perhaps some 40,000 km in all) with stairways, suspension bridges and waystations (tampu) about a day's walk apart, moved armies, mit'a labourers and llama caravans across the empire (Hyslop 1984; D'Altroy 2014; Cieza de León). Built mainly under Pachacuti and Thupa Inca, and incorporating older Wari and Chimú roads (Hyslop 1984), it is the state infrastructure of the empire (RULES 6.2: state). Faster infantry and villagers render the roads; the relay runners (chaski) are an N2 idea (see ideas). Villager speed is not also given as a passive bonus, so the roads are not counted twice."
 relevance = "The road network held the Tawantinsuyu together: without it there would have been no Andean empire of this size."
 
 [[unique_tech]]

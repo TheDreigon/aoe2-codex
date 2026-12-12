@@ -42,6 +42,7 @@ sources = [
   "Ana María Groot, Sal y poder en el altiplano de Bogotá (2008)",
   "Sylvia Broadbent, ‘A prehistoric field system in Chibcha territory, Colombia’, Ñawpa Pacha 6 (1968)",
   "Lorena Rodríguez-Gallo, ‘Camellones e agricultura pré-hispânica na Sabana de Bogotá-Colômbia’, Estudos do Quaternário 18 (2018)",
+  "María Luisa Rodríguez de Montes, ‘Los güechas o guechas en Cundinamarca’, Archivo de Filología Aragonesa 59–60 (2002–04)",
 ]
 
 [[bonus]]
@@ -60,8 +61,8 @@ kind = "military"
 level = 1
 change = "kept"
 precedent = "Champi Warriors and Archery Range Units +1/2/3 melee armor in Feudal/Castle/Imperial Age (Muisca)"
-basis = "The chroniclers describe long shields and several layers of cotton mantles, which protected against clubs and darts at close quarters, and the Muisca were great weavers (Langebaek 2019). Limiting the bonus to melee armour and to these units is a game choice, as the analysis notes. Effect unchanged; the in-game text only renames the Champi Warriors as Club Warriors. The Blacksmith tiers (Forging, Iron Casting, Bodkin Arrow, Scale Mail, Chain Mail and Plate Mail Armor) keep their generic names as a flagged generic equipment level (RULES 6.16.6): the Muisca had no metal weapons or armour (tumbaga was for ornaments and offerings). No armour tier is renamed after the mantles (RULES 6.16.15): the sources describe everyday mantles worn in layers rather than a distinct armour garment, and no muysccubun term for them as armour is known. Chemistry stays for its +1 ranged attack as a flagged abstraction. The Muisca lack Blast Furnace and Ring Archer Armor in the game, and the design leaves it so."
-relevance = "Cotton weaving was a Muisca hallmark, and layered mantles with long shields were their battle dress."
+basis = "The chroniclers describe long shields, and the Muisca were great weavers (Langebaek 2019). The quilted coats of native mantles stuffed with raw cotton that the chroniclers describe in the Panche wars were worn by the Spaniards, and no such armour is recorded among Muisca troops (Rodríguez de Montes 2002–04), so the mantles in this bonus are an inference from Muisca weaving. Limiting the bonus to melee armour and to these units is a game choice, as the analysis notes. Effect unchanged; the in-game text only renames the Champi Warriors as Club Warriors. The Blacksmith tiers (Forging, Iron Casting, Bodkin Arrow, Scale Mail, Chain Mail and Plate Mail Armor) keep their generic names as a flagged generic equipment level (RULES 6.16.6): the Muisca had no metal weapons or armour (tumbaga was for ornaments and offerings). No armour tier is renamed after the mantles (RULES 6.16.15): the sources describe everyday mantles worn in layers rather than a distinct armour garment, and no muysccubun term for them as armour is known. Chemistry stays for its +1 ranged attack as a flagged abstraction. The Muisca lack Blast Furnace and Ring Archer Armor in the game, and the design leaves it so."
+relevance = "Cotton weaving was a Muisca hallmark, and long shields were their warriors’ defence."
 
 [[bonus]]
 text = "Monks regain faith +50% faster"
@@ -131,9 +132,9 @@ effect = "All gold income +10% faster; Market trading fee reduced to 10%"
 level = 1
 change = "new"
 precedent = "Grand Trunk Road (Hindustanis): identical effect, shared, moved to the Town Center and renamed"
-basis = "Muisca commoners paid tribute to their caciques, and the caciques to the zipa of Bacatá and the zaque of Hunza, largely in cotton mantles and gold (Langebaek 2019; Gamboa 2010). Gold income renders the tribute that flowed to the chiefs; the lower market fee renders the mantle as the measure of exchange. Tribute is a chiefly institution, so this is the Town Center tech of a people organised in chiefdoms (RULES 6.2 and 6.3). The effect is Grand Trunk Road, kept by the Hindustanis as Tanka and shared in the Anglo-Saxons', Burgundians', Khitans' and Malay designs; five more designs use its gold half, in the Arabs', Avars', Bulgarians' and Danes' techs and the Byzantines' passive (RULES 6.7; reuse is accepted in N1, RULES 6.16.12)."
-relevance = "Cloth tribute tied Muisca households to their chiefs and the chiefs to the zipa and the zaque: the mantle was the measure of Muisca wealth."
-contested = "Whether mantles were money proper is debated (see the civ-level note). Decision: Cotton Mantles is kept rather than a level-2 tech for the code of laws that 17th-century chroniclers attribute to the zipa Nemequene (c. 1490–1514; Piedrahita), whose historicity is contested."
+basis = "The chroniclers and Gamboa (2010) describe Muisca commoners paying tribute to their caciques, and the caciques to the zipa of Bacatá and the zaque of Hunza, largely in cotton mantles and gold; Langebaek (2019) reads the deliveries to the caciques as voluntary gifts instead (see contested). Gold income renders the tribute that flowed to the chiefs; the lower market fee renders the mantle as the measure of exchange. Tribute is a chiefly institution, so this is the Town Center tech of a people organised in chiefdoms (RULES 6.2 and 6.3). The effect is Grand Trunk Road, kept by the Hindustanis as Tanka and shared in the Anglo-Saxons', Burgundians', Khitans' and Malay designs; five more designs use its gold half, in the Arabs', Avars', Bulgarians' and Danes' techs and the Byzantines' passive (RULES 6.7; reuse is accepted in N1, RULES 6.16.12)."
+relevance = "Mantles given as tribute or gifts linked Muisca households to their chiefs and the chiefs to the zipa and the zaque: the mantle was the measure of Muisca wealth."
+contested = "Whether mantles were money proper is debated (see the civ-level note), and so is whether the deliveries to the caciques were tribute: Gamboa (2010) reads them as tribute, Langebaek (2019) as voluntary, symbolic gifts rather than coerced tribute. Decision: Cotton Mantles is kept rather than a level-2 tech for the code of laws that 17th-century chroniclers attribute to the zipa Nemequene (c. 1490–1514; Piedrahita), whose historicity is contested."
 
 [tree]
 add = ["Arson", "Traction Trebuchet"]

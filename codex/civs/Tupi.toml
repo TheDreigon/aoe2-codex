@@ -40,7 +40,7 @@ sources = [
   "Simão de Vasconcelos, Crônica da Companhia de Jesus do Estado do Brasil (1663)",
   "Alfred Métraux, La civilisation matérielle des tribus Tupi-Guarani (1928); La religion des Tupinamba (1928)",
   "Florestan Fernandes, A organização social dos Tupinambá (1949); A função social da guerra na sociedade Tupinambá (1952)",
-  "Manuela Carneiro da Cunha & Eduardo Viveiros de Castro, ‘Vingança e temporalidade: os Tupinambás’, Journal de la Société des Américanistes 71 (1985)",
+  "Manuela Carneiro da Cunha & Eduardo Viveiros de Castro, ‘Vingança e temporalidade: os Tupinamba’, Journal de la Société des Américanistes 71 (1985)",
   "Eduardo Viveiros de Castro, A inconstância da alma selvagem (2002)",
   "Carlos Fausto, ‘Fragmentos de história e cultura tupinambá’ (1992)",
   "John Hemming, Red Gold (1978)",
@@ -72,9 +72,9 @@ level = 1
 change = "new"
 replaces = "Fallen units return 15% of their cost"
 precedent = "Warships cost -10/15/20% in Feudal/Castle/Imperial Age (Vikings)"
-basis = "War parties travelled in fleets of bark and dugout canoes (igara, ubá), each carrying many warriors: Staden, a captive of the Tupinambá in 1554, describes a raiding fleet of several dozen canoes against the Tupiniquim near Bertioga (38 in a summary of his account). A ‘battle of the canoes’ in Guanabara Bay in 1566 is a later Jesuit tradition, told by Simão de Vasconcelos (1663) and bound up with the legend of Saint Sebastian. The bonus it replaces had no clear link and, if it alluded to anthropophagy, inverted it: the Tupinambá ate captive enemies, not their own dead (rated unfounded)."
+basis = "War parties travelled in fleets of bark and dugout canoes (igara, ubá), each carrying many warriors: Staden, a captive of the Tupinambá in 1554, describes a raiding fleet of 38 canoes, each with about eighteen men, against the Tupiniquim near Bertioga (ch. XLI of the 1874 translation). A ‘battle of the canoes’ in Guanabara Bay in 1566 is a later Jesuit tradition, told by Simão de Vasconcelos (1663) and bound up with the legend of Saint Sebastian. The bonus it replaces had no clear link and, if it alluded to anthropophagy, inverted it: the Tupinambá ate captive enemies, not their own dead (rated unfounded)."
 relevance = "Coastal raiding by canoe fleets was, with the taking of captives, the defining form of Tupinambá war."
-contested = "Staden's canoe count and the size of the crews have not been checked against the 2008 edition; the 1566 battle is known only from the later Jesuit tradition."
+contested = "The 1566 battle is known only from the later Jesuit tradition."
 
 [[bonus]]
 text = "Blackwood Archers available at the Archery Range in Imperial Age"
@@ -135,7 +135,7 @@ effect = "Builders work +30% faster"
 level = 2
 change = "new"
 precedent = "Builders work +30% faster (Spanish). No existing unique tech renders collective labour."
-basis = "Village men cleared the forest together for new manioc gardens and built the great longhouses and the palisades in common work parties, and villages were moved and rebuilt every few years (Métraux 1928; Fernandes 1949); Old Tupi motyrõ, ‘work in common’, is the source of Brazilian Portuguese ‘mutirão’. Faster building renders the work parties that raised and rebuilt the villages; the clearing of the gardens already carries the Coivara rename, and a wood-gathering effect would stack a second gathering bonus on manioc farming (RULES 6.14). For a people without a state the Town Center tech represents a community institution (RULES 6.3); its basis is thin, since the 16th-century sources describe the communal clearing and building but not the institution's name, which is known from colonial Tupi. Decision: Motyrõ is kept rather than a level-2 tech for the council of elders and principal men that decided war, village moves and the fate of captives (Léry 1578; Thevet 1557; Fernandes 1949), which is better attested but has no fitting existing effect."
+basis = "Village men cleared the forest together for new manioc gardens and built the great longhouses and the palisades in common work parties, and villages were moved and rebuilt every few years (Métraux 1928; Fernandes 1949), or every five or six months in Léry's account (1578, ch. XVIII); Old Tupi motyrõ, ‘work in common’, is the source of Brazilian Portuguese ‘mutirão’. Faster building renders the work parties that raised and rebuilt the villages; the clearing of the gardens already carries the Coivara rename, and a wood-gathering effect would stack a second gathering bonus on manioc farming (RULES 6.14). For a people without a state the Town Center tech represents a community institution (RULES 6.3); its basis is thin, since the 16th-century sources describe the communal clearing and building but not the institution's name, which is known from colonial Tupi. Decision: Motyrõ is kept rather than a level-2 tech for the council of elders and principal men that decided war, village moves and the fate of captives (Léry 1578; Thevet 1557; Fernandes 1949), which is better attested but has no fitting existing effect."
 relevance = "Collective work raised and moved the villages and cleared their gardens, and the institution and its Tupi name live on in Brazil as the mutirão."
 
 [tree]
