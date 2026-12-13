@@ -44,6 +44,15 @@ TREE_NAMES = {  # design name -> name used in the site's tree files
     'Elite Blackwood Archers': 'Elite Blackwood Archer',
 }
 CHANGE_LABELS = {'kept': 'Kept from the game', 'new': 'New in the codex', 'changed': 'Changed by the codex'}
+# Rework levels (RULES section 5): every change on the site carries its level label. Changes to the tree
+# (items added, removed or renamed) only redistribute existing content, so they are level 1.
+LEVEL_TEXTS = {
+    1: 'Level 1: uses only what the game already has (existing units, techs and effects, redistributed, '
+       'renamed or recombined).',
+    2: 'Level 2: built from mechanics the game already supports, with no new art: a new unique tech (even one '
+       'whose effect exists elsewhere), an existing unit with adapted stats, or an effect stronger than the game has it.',
+}
+TREE_LEVEL = 1
 WHY_LIMIT = 900  # characters of a reason shown in the bonus panel's tooltips
 UNIQUE_UNIT_CAP = 2  # RULES 6.1: 1 or 2 unique units per civ
 UNIQUE_UNIT_EXCEPTIONS = {'Chinese': 3}  # owner's decision, 18 October 2026 (RULES 6.1)
@@ -146,9 +155,7 @@ def shorten(text, limit):
 
 def why_text(item):
     """The reason for a design element: how it relates to the game, then its basis."""
-    head = CHANGE_LABELS.get(item.get('change'), '')
-    if head and item.get('level'):
-        head += f' (level {item["level"]})'
+    head = CHANGE_LABELS.get(item.get('change'), '')  # the level is shown by its own tag or label
     if item.get('replaces'):
         head += f'; replaces {item["replaces"]}' if head else f'Replaces {item["replaces"]}'
     parts = [head + '.'] if head else []
@@ -212,6 +219,20 @@ def markdown_html(text):
 
 def with_why(html, why):
     return f'<span class="codex-why" data-codex-why="{esc_attr(shorten(why, WHY_LIMIT))}">{html}</span>' if why else html
+
+
+def change_level(item):
+    """The level of a design element the codex added or changed; None for one kept from the game."""
+    return item.get('level') if item.get('change') in ('new', 'changed') else None
+
+
+def level_tag(item):
+    """The small N1/N2 label shown after a design element the codex added or changed."""
+    level = change_level(item)
+    if level not in LEVEL_TEXTS:
+        return ''
+    return (f' <span class="codex-level codex-level--{level}" data-codex-why="{esc_attr(LEVEL_TEXTS[level])}">'
+            f'N{level}</span>')
 
 
 def grid_position(tree, node_id):
@@ -351,10 +372,10 @@ class Builder:
         key = str(node['help_string_id'] - 79000)
         return self.strings_en.get(key) or self.s.extra.get(key, '')
 
-    def note(self, node, kind, why):
+    def note(self, node, kind, why, level=None):
         """Record a change on the tree: added, convention (added as a game convention), removed, renamed,
-        new (unique item) or kept (unique item)."""
-        self.notes.setdefault(self.civ, []).append((node, kind, why or ''))
+        new (unique item) or kept (unique item), with its level (None for an item kept from the game)."""
+        self.notes.setdefault(self.civ, []).append((node, kind, why or '', level))
 
     def renamed_strings(self, node, old, new, note=None):
         node['name'] = new
@@ -516,7 +537,7 @@ class Builder:
                         self.place_line(tree, building, [node], prefer_col=prefer_col, prefer_rows=[base_row])
                         if u.get('stats'):
                             self.adapt_stats(tree, node, u['stats'])
-                        self.note(node, 'kept' if u.get('change') == 'kept' else 'new', why_text(u))
+                        self.note(node, 'kept' if u.get('change') == 'kept' else 'new', why_text(u), change_level(u))
                         self.design_units.add(id(node))
                     continue
                 else:
@@ -531,7 +552,7 @@ class Builder:
             for n in present:
                 retype(tree, n, 'UniqueUnit')
                 self.design_units.add(id(n))
-                self.note(n, 'kept' if u.get('change') == 'kept' else 'new', why_text(u))
+                self.note(n, 'kept' if u.get('change') == 'kept' else 'new', why_text(u), change_level(u))
                 if n['name'] == model and name != model:
                     self.renamed_strings(n, model, name, f'(Codex: the game\'s {model}.)')
                 elif n['name'] == f'Elite {model}' and name != model and f'Elite {model}' not in renamed_elites:
@@ -556,7 +577,7 @@ class Builder:
                 if tier == 'base' or parse_stats(u['stats'], 'elite'):
                     self.adapt_stats(tree, n, u['stats'], tier)
             self.design_units.add(id(n))
-            self.note(n, 'kept' if u.get('change') == 'kept' else 'new', why_text(u))
+            self.note(n, 'kept' if u.get('change') == 'kept' else 'new', why_text(u), change_level(u))
 
     def adapt_stats(self, tree, node, stats_text, tier='base'):
         """Give a level-2 unit its own data entry with the design's adapted stats (other civs keep the model)."""
@@ -649,7 +670,7 @@ class Builder:
                 old_cells.remove(slot)
             self.place_line(tree, building, [node], prefer_col=slot[2] if slot else None,
                             prefer_rows=[slot[1] if slot else AGE_ROWS[age][0]])
-            self.note(node, 'kept' if ut.get('change') == 'kept' else 'new', why_text(ut))
+            self.note(node, 'kept' if ut.get('change') == 'kept' else 'new', why_text(ut), change_level(ut))
 
     # ---- tree and renames ---------------------------------------------------------------------
     def nodes_named(self, tree, name):
@@ -668,7 +689,7 @@ class Builder:
                 self.report.append(f'{self.civ}: remove {name}: not in the tree')
             for n in nodes:
                 if n.get('node_status') != 'NotAvailable':
-                    self.note(n, 'removed', reasons.get(name))
+                    self.note(n, 'removed', reasons.get(name), TREE_LEVEL)
                 n['node_status'] = 'NotAvailable'
         pending = []  # added items that need a place in the tree
         for name in t.get('add', []):
@@ -676,7 +697,7 @@ class Builder:
             if nodes:
                 for n in nodes:
                     if n.get('node_status') == 'NotAvailable':
-                        self.note(n, added(name), reasons.get(name))
+                        self.note(n, added(name), reasons.get(name), TREE_LEVEL)
                     n['node_status'] = 'ResearchedCompleted'
                 continue
             tname = TREE_NAMES.get(name, name)
@@ -686,7 +707,7 @@ class Builder:
                 if building['grid']:
                     building['grid'] = [[None for _ in row] for row in building['grid']]
                 tree['buildings'].append(building)
-                self.note(building, added(name), reasons.get(name))
+                self.note(building, added(name), reasons.get(name), TREE_LEVEL)
                 continue
             tmpl = self.template(tname)
             if not tmpl:
@@ -711,7 +732,7 @@ class Builder:
             if self.place_line(tree, root['building'], [p['node'] for p in line], anchor_id=root['anchor'],
                                prefer_col=root['col'], prefer_rows=[p['row'] for p in line]):
                 for p in line:
-                    self.note(p['node'], added(p['name']), reasons.get(p['name']))
+                    self.note(p['node'], added(p['name']), reasons.get(p['name']), TREE_LEVEL)
 
     def apply_renames(self, tree, design):
         for rn in design.get('rename', []):
@@ -725,31 +746,34 @@ class Builder:
                 if rn.get('model') in self.icons and n.get('use_type') == 'Unit':
                     n['picture_index'] = self.icons[rn['model']]
                 self.note(n, 'renamed', f'Renamed from {rn["from"]}' + (f', with the look of the {rn["model"]}' if rn.get('model') else '')
-                          + '. ' + rn.get('basis', ''))
+                          + '. ' + rn.get('basis', ''), TREE_LEVEL)
 
     # ---- civ panel ----------------------------------------------------------------------------
     def civ_text(self, design, file_stem, extra_units=()):
         p = design['profile']
         lines = [esc(design['label'])]
         meta = f'Time window: <b>{esc(p["window"])}</b>.'
+        rename = ''
         if design.get('original_name'):
             meta += f' Called <b>{esc(design["original_name"])}</b> in the game.'
-        lines.append(f'<i>{meta}</i>')
+            rename = level_tag({'change': 'changed', 'level': TREE_LEVEL})  # renaming a civ is level 1
+        lines.append(f'<i>{meta}</i>' + rename)
         lines.append('')
         for b in design.get('bonus', []):
-            lines.append('• ' + with_why(esc(b['text']), why_text(b)))
+            lines.append('• ' + with_why(esc(b['text']), why_text(b)) + level_tag(b))
         lines.append('')
         lines.append('<b>Unique Units:</b>')
-        units = [with_why(f'{esc(u["name"])} ({esc(u.get("building", "Castle"))})', why_text(u)) for u in design.get('unique_unit', [])]
-        units += [with_why(f'{esc(name)} ({esc(building)})', SINGLE_CIV_WHY) for name, building in extra_units]
+        units = [with_why(f'{esc(u["name"])} ({esc(u.get("building", "Castle"))})', why_text(u)) + level_tag(u) for u in design.get('unique_unit', [])]
+        units += [with_why(f'{esc(name)} ({esc(building)})', SINGLE_CIV_WHY) + level_tag({'change': 'new', 'level': TREE_LEVEL})
+                  for name, building in extra_units]
         lines.append(', '.join(units))
         lines.append('')
         lines.append('<b>Unique Techs:</b>')
         for ut in design.get('unique_tech', []):
-            lines.append('• ' + with_why(f'{esc(ut["name"])} [{esc(ut["building"])}, {esc(ut["age"])}] ({esc(ut["effect"])})', why_text(ut)))
+            lines.append('• ' + with_why(f'{esc(ut["name"])} [{esc(ut["building"])}, {esc(ut["age"])}] ({esc(ut["effect"])})', why_text(ut)) + level_tag(ut))
         lines.append('')
         lines.append('<b>Team Bonus:</b>')
-        lines.append(with_why(esc(design['team_bonus']['text']), why_text(design['team_bonus'])))
+        lines.append(with_why(esc(design['team_bonus']['text']), why_text(design['team_bonus'])) + level_tag(design['team_bonus']))
         lines.append('')
         lines.append(f'<a href="{REPO_URL}{file_stem}.toml" target="_blank">Design notes and sources</a>')
         return '<br>\n'.join(lines)
@@ -804,12 +828,14 @@ class Builder:
         changes = {}
         for civ_key, notes in self.notes.items():
             nodes = changes.setdefault(civ_key, {})
-            for obj, kind, why in notes:
+            for obj, kind, why, level in notes:
                 entry = nodes.setdefault(obj['id'], {'kinds': [], 'why': []})
                 if kind not in entry['kinds']:
                     entry['kinds'].append(kind)
                 if why and why not in entry['why']:
                     entry['why'].append(why)
+                if level and level > entry.get('level', 0):
+                    entry['level'] = level
         # History texts (codex/history/<design file>.md), loaded by codex.js when the History button is used.
         histories = {}
         for civ_key, (design, stem) in designs.items():
@@ -850,7 +876,7 @@ class Builder:
         # The page's own scripts and styles carry the build too, so a cached older version.js,
         # codex.js or codex.css is never used with this build's data.
         assets = hashlib.sha1(b''.join((OUT.parent / f).read_bytes() for f in ('codex.js', 'codex.css', 'compare.js'))).hexdigest()[:8]
-        for page in ('index.html', 'compare.html'):
+        for page in ('index.html', 'compare.html', 'about.html'):
             path = OUT.parent / page
             html = path.read_text(encoding='utf-8')
             html = re.sub(r'src="version\.js(\?v=[0-9a-f]+)?"', f'src="version.js?v={hashlib.sha1(js.encode()).hexdigest()[:12]}"', html)
@@ -884,7 +910,7 @@ class Builder:
                 shared = len(holders.get(self.unit_identity(n), ())) > 1
                 if n['node_type'] in ('Unit', 'RegionalUnit', 'UnitUpgrade') and not shared:
                     retype(trees[civ_key.upper()], n, 'UniqueUnit')
-                    self.note(n, 'new', SINGLE_CIV_WHY)
+                    self.note(n, 'new', SINGLE_CIV_WHY, TREE_LEVEL)
                     b, _, _ = grid_position(trees[civ_key.upper()], n['id'])
                     line = (n['name'][6:] if n['name'].startswith('Elite ') else n['name'], b['name'] if b else '?')
                     if line not in single.setdefault(civ_key, []):

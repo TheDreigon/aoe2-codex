@@ -62,10 +62,21 @@
         return civ ? civ[nodeId] : undefined;
     }
 
+    // Rework levels (codex RULES section 5): a short text for the legend and the full one (the same as
+    // build_site.py's LEVEL_TEXTS) for its tooltip.
+    const LEVELS = {
+        1: ['existing content only', 'Level 1: uses only what the game already has (existing units, techs and '
+            + 'effects, redistributed, renamed or recombined).'],
+        2: ['new techs, units or values from existing mechanics', 'Level 2: built from mechanics the game already '
+            + 'supports, with no new art: a new unique tech (even one whose effect exists elsewhere), an existing '
+            + 'unit with adapted stats, or an effect stronger than the game has it.'],
+    };
+
     function labelOf(entry) {
-        return entry.kinds.map(function (kind) {
+        const label = entry.kinds.map(function (kind) {
             return KINDS[kind].label;
         }).join('; ');
+        return label + (entry.level ? ' (level ' + entry.level + ')' : '');
     }
 
     const drawItem = window.drawItem;
@@ -137,6 +148,10 @@
         if (link) {
             link.href = 'compare.html' + window.location.search + window.location.hash;
         }
+        const about = document.getElementById('codex-about');
+        if (about) {  // the About page's back link returns to the same civ
+            about.href = 'about.html' + window.location.search + window.location.hash;
+        }
     }
 
     function addTools() {
@@ -151,11 +166,17 @@
             return `<span class="codex-legend__item"><span class="codex-badge" style="background:${KINDS[kind].colour}">`
                 + `${KINDS[kind].glyph}</span> ${KINDS[kind].key}</span>`;
         }).join(' ');
+        const levels = Object.keys(LEVELS).map(function (level) {
+            return `<span class="codex-legend__item codex-legend__item--wrap"><span class="codex-level codex-level--${level}" `
+                + `data-codex-why="${esc(LEVELS[level][1])}">N${level}</span> ${LEVELS[level][0]}</span>`;
+        }).join(' ');
         tools.innerHTML = '<a id="codex-compare" class="codex-button" href="compare.html">⇄ Compare with the game</a> '
-            + '<button id="codex-history" class="codex-button" type="button" hidden>History</button>'
+            + '<button id="codex-history" class="codex-button" type="button" hidden>History</button> '
+            + '<a id="codex-about" class="codex-button" href="about.html">About</a>'
             + '<label class="codex-toggle"><input type="checkbox" id="codex-markers"> Show the codex changes</label>'
             + `<p class="codex-legend">${legend}</p>`
-            + '<p class="codex-legend">Hover over a marked item or a dotted line for the reason; click an item for the full text.</p>';
+            + `<p class="codex-legend">Levels: ${levels}</p>`
+            + '<p class="codex-legend">Hover over a marked item, a dotted line or a level tag for the reason; click an item for the full text.</p>';
         civinfo.insertBefore(tools, civtext);
         let show = true;
         try {

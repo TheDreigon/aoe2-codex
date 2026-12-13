@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <!-- aoe2-codex: kept out of search engines until the project is announced -->
+    <meta name="robots" content="noindex">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../img/favicon.png">
+    <title>About aoe2-codex</title>
+    <link rel="stylesheet" href="../fonts/merriweather.css">
+    <link rel="stylesheet" href="codex.css?v=94b411b5">
+</head>
+
+<body class="about">
+<main class="about__page">
+    <p><a id="about-back" href="index.html">« Back to the codex</a></p>
+    <h1>About aoe2-codex</h1>
+    <p class="about__lead">
+        aoe2-codex (the codex, for short) is a non-commercial fan rework of the civilizations of
+        <i>Age of Empires II: Definitive Edition</i>, made for historical accuracy. Each civilization stands for a
+        defined people or state in a stated time window, and its bonuses, unique units, unique technologies and
+        tech tree are redesigned to match the historical sources, mostly with what the game already has. It is not
+        a mod and cannot be played in the game: it is a set of designs, each with its reasons and sources, shown
+        on a copy of the aoe2techtree tech tree.
+    </p>
+    <p>
+        The codex covers 52 of the game's 56 civilizations. The other four are out of scope and shown unchanged:
+        Wei, Shu and Wu (short-lived rival regimes of the third century, before the codex's period of 500–1500)
+        and the Romans (the late Western Empire, also before it; the medieval Romans are the Byzantines).
+    </p>
+    <p>
+        Ten civilizations appear under a new name, so look for them under it: the Saxons are the Anglo-Saxons,
+        the Saracens the Arabs, the Spanish the Castilians, the Britons the English, the Celts the Gaels, the
+        Teutons the Germans, the Vikings the Norwegians, the Slavs the Rus', the Varangians the Swedes and the
+        Dravidians the Tamils; and the Huns are replaced by the Avars. The civilization's panel always gives the
+        game's name.
+    </p>
+
+    <h2>How to read the site</h2>
+    <ul>
+        <li><b>The civilization's panel</b> (left) gives its time window, its bonuses, unique units, unique
+            technologies and team bonus. A dotted underline means there is a reason: hover over it to read it.
+            Each bonus, unique unit, unique technology, team bonus or civilization name that the codex added or
+            changed carries a level tag, <span class="codex-level codex-level--1">N1</span>
+            or <span class="codex-level codex-level--2">N2</span> (see the levels below).</li>
+        <li><b>The marks on the tree</b> show what the codex changed:
+            <span class="codex-badge" style="background:#b3261e">−</span> removed,
+            <span class="codex-badge" style="background:#1e7d34">+</span> added,
+            <span class="codex-badge" style="background:#5f6368">⚖</span> added as a game convention,
+            <span class="codex-badge" style="background:#b8860b">★</span> new or changed unique item and
+            <span class="codex-badge" style="background:#2b5d9e">R</span> renamed. Hover over a marked item for
+            the reason and its level; click it for the full text. "Show the codex changes" hides or shows the marks.</li>
+        <li><b>Compare with the game</b> shows the codex tree side by side with the game's original tree for the
+            same civilization.</li>
+        <li><b>History</b> opens a short history of the civilization: who they were, their rise, war and
+            society, their end, how the codex renders them, the points historians dispute, and the sources.</li>
+        <li><b>Design notes and sources</b>, at the end of each panel, opens the civilization's design file on
+            GitHub, which gives the reason for every element, with sources wherever possible.</li>
+    </ul>
+
+    <h2>Levels</h2>
+    <p>
+        Every change has a level. The level measures how much work a modder would need to build it in the
+        game, not how important it is.
+    </p>
+    <table>
+        <tr>
+            <th>Level</th>
+            <th>What it covers</th>
+        </tr>
+        <tr>
+            <td><span class="codex-level codex-level--1">N1</span> Redistribute</td>
+            <td>Only what the game already has: moving existing units, technologies and buildings between
+                civilizations, renaming them, and rewriting bonuses with effects that already exist (also applied to
+                fewer targets or at a lower strength). Every item added to, removed from or renamed in a tree is
+                level 1; new or changed unique technologies and units can be level 1 or 2.</td>
+        </tr>
+        <tr>
+            <td><span class="codex-level codex-level--2">N2</span> Adjust</td>
+            <td>Mechanics the game engine already supports, with no new art: for example a new unique technology
+                (level 2 even when its effect already exists elsewhere in the game), an existing unit with adapted
+                statistics, or an existing effect made stronger than the game has it.</td>
+        </tr>
+        <tr>
+            <td>N3 Rebuild</td>
+            <td>New units, buildings, mechanics, art or civilizations. Not part of the current designs.</td>
+        </tr>
+    </table>
+    <p>
+        The designs are at level 1, with 55 level-2 elements in 34 of the 52 civilizations where history called
+        for them: 52 new unique technologies (about two in five of the codex's 134), nearly all built from effects
+        the game already has, plus two unique units with adapted statistics and one bonus. Version 1.0 completes
+        level 1 for all 52 civilizations; later versions will take the designs to levels 2 and 3.
+    </p>
+
+    <h2>How the designs are made</h2>
+    <ul>
+        <li><b>A civilization</b> is a people or state with its own identity, a core territory (or, for nomads,
+            a grazing range) and about two centuries of continuity, mostly within 500–1500, whose way of fighting
+            and living differed from its neighbours' and is documented well enough to design it without inventing.</li>
+        <li><b>The relevance test:</b> a trait earns a bonus, a unique unit, a unique technology or the team bonus
+            only if erasing it from the civilization's history would change its course or identity.</li>
+        <li><b>Every element has a basis</b>: a reason, with sources wherever possible (each design file also
+            lists its main sources). Where historians disagree, the design file lists the contested points and
+            says which reading it follows.</li>
+        <li><b>Game conventions</b> are kept where play needs them and history gives nothing, and they are
+            flagged as such. For example, every civilization keeps at least one heavy siege engine (a Trebuchet,
+            Traction Trebuchet or Bombard Cannon) so that it can answer enemy trebuchets; where history gives it
+            none, it has the Traction Trebuchet as a game convention
+            (marked <span class="codex-badge" style="background:#5f6368">⚖</span>).</li>
+    </ul>
+    <p>
+        The full rules are in <a href="https://github.com/TheDreigon/aoe2-codex/blob/master/codex/RULES.md"
+        target="_blank">RULES.md</a>; the designs, one file per civilization, are in
+        <a href="https://github.com/TheDreigon/aoe2-codex/tree/master/codex/civs" target="_blank">codex/civs</a>,
+        and the civilizations left out are explained in
+        <a href="https://github.com/TheDreigon/aoe2-codex/blob/master/codex/out-of-scope.md" target="_blank">out-of-scope.md</a>.
+    </p>
+
+    <h2>The history texts</h2>
+    <p>
+        Each civilization has a history text of under 1,000 words, written for the codex and not taken from the
+        game. Like all the codex's historical content, they are AI-assisted: each text was checked by three
+        separate AI reviews (facts and sources; agreement with the design and the time window; popular myths and
+        readability) and then revised, and all 52 were finally checked against each other so that shared events,
+        names and dates agree. They may still contain errors, and corrections with sources are welcome. Their
+        sources are listed at the end of each text, and the texts are in
+        <a href="https://github.com/TheDreigon/aoe2-codex/tree/master/codex/history" target="_blank">codex/history</a>.
+    </p>
+
+    <h2>Who made it</h2>
+    <p>
+        <a href="https://github.com/TheDreigon" target="_blank">TheDreigon</a> created the codex and owns it:
+        its ideas and direction, rules, design decisions and review. Claude, Anthropic's AI assistant, did the
+        research, design drafts, reviews and tooling under the owner's direction.
+    </p>
+    <p>
+        The codex is built on <a href="https://github.com/SiegeEngineers/aoe2techtree" target="_blank">aoe2techtree</a>,
+        a project by <a href="https://siegeengineers.org">Siege Engineers</a> (MIT License): the site, its code and
+        its data files, which the codex builds on, are their work. The codex is an independent fork, and the
+        aoe2techtree authors are not involved in it. The original pages are still here:
+        <a href="../">the game's tech tree (DE)</a>, <a href="../ror/">Return of Rome</a> and
+        <a href="../chronicles/">Chronicles</a>. The project's files, and what comes from aoe2techtree and what is
+        new, are on <a href="https://github.com/TheDreigon/aoe2-codex" target="_blank">GitHub</a>.
+    </p>
+
+    <footer class="about__footer">
+        Age of Empires II &copy; Microsoft Corporation. <b>aoe2-codex</b> and <b>aoe2techtree</b> were created under
+        Microsoft's "<a href="https://www.xbox.com/en-us/developers/rules" rel="nofollow">Game Content Usage Rules</a>"
+        using assets from Age of Empires II, and they are not endorsed by or affiliated with Microsoft.
+    </footer>
+</main>
+<script>
+    // Back to the civ the visitor came from (the About button passes the page's search and hash).
+    document.getElementById('about-back').href = 'index.html' + window.location.search + window.location.hash;
+</script>
+</body>
+</html>

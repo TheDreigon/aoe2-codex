@@ -20,7 +20,7 @@ Buddhist images were defaced, probably under the Hindu king Jayavarman VIII (124
 
 ## In the codex
 
-Rice, temple building, royal elephants, spear levies and roadside rest houses stand behind *Farms +10% food*, *Builders work +25% faster*, *Battle Elephants move +10% faster*, *Spearman-line costs -25%* and *Can build Dharmashala in Imperial Age*, and the writing and learning passed to the Tai and Lao give the team bonus, *Universities work +80% faster*. The *Ballista Elephant* and *Double Crossbows* render the double-bow engines (the tech's extra bolt is a game liberty), and *Arogyashala* the hospitals. The tree lacks stone-throwers (except the *Traction Trebuchet*, a game convention), Knights, horse archers and guns.
+Rice, temple building, royal elephants, spear levies and roadside rest houses stand behind *Farms +10% food*, *Builders work +25% faster*, *Battle Elephants move +10% faster*, *Spearman-line costs -25%* and *Can build Dharmashala in Imperial Age*, and the writing and learning passed to the Tai and Lao give the team bonus, *Universities work +80% faster*. The *Ballista Elephant* and *Double Crossbow* render the double-bow engines (the tech's extra bolt is a game liberty), and *Arogyashala* the hospitals. The tree lacks stone-throwers (except the *Traction Trebuchet*, a game convention), Knights, horse archers and guns.
 
 [design notes and sources](https://github.com/TheDreigon/aoe2-codex/blob/master/codex/civs/Khmer.toml)
 
