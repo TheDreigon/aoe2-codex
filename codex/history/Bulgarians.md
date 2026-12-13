@@ -2,7 +2,7 @@
 
 ## Who they were
 
-The codex's Bulgarians are the two medieval Bulgarian empires of the Balkans. The First (681–1018), a steppe-style khanate, became a tsardom (empire) under Simeon; after Byzantine rule came the Second (1185–1396), ruled by the Asen and later Shishman dynasties. Their heartland was the lower Danube and the Balkan Mountains; at times they held much of Thrace and Macedonia. The founding Bulgars, steppe herders from north of the Black Sea, ruled the Slavs, already settled south of the Danube in their own chiefdoms; the two merged into one Slavic-speaking people. The Second Empire drew on Vlachs (many of them herders, speaking a Latin-based language) and Cuman allies (Turkic nomads).
+The codex's Bulgarians are the two medieval Bulgarian empires of the Balkans. The First (681–1018), a steppe-style khanate, became a tsardom (empire) under Simeon; after Byzantine rule came the Second (1185–1396), ruled by the Asen, Terter and Shishman dynasties. Their heartland was the lower Danube and the Balkan Mountains; at times they held much of Thrace and Macedonia. The founding Bulgars, steppe herders from north of the Black Sea, ruled the Slavs, already settled south of the Danube in their own chiefdoms; the two merged into one Slavic-speaking people. The Second Empire drew on Vlachs (many of them herders, speaking a Latin-based language) and Cuman allies (Turkic nomads).
 
 ## Rise and height
 

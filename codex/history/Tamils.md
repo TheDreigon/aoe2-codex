@@ -2,7 +2,7 @@
 
 ## Who they were
 
-The codex's Tamils are the people of the Tamil country (Tamilakam, roughly modern Tamil Nadu) under the Pallavas of Kanchipuram, the Pandyas of Madurai and, above all, the imperial Cholas of Thanjavur. The civilization runs from about 575, when the Pallavas and Pandyas revived, to the Delhi Sultanate's conquest of Madurai (1323). The Cholas at their peak (985–1120) also ruled northern Sri Lanka and parts of the Deccan plateau, and claimed the Maldives. The game's "Dravidians" comes from *dravida*, a Sanskrit name used above all for the Tamil country, later given to a language family; Tamil is the people's own name.
+The codex's Tamils are the people of the Tamil country (Tamilakam, roughly modern Tamil Nadu) under the Pallavas of Kanchipuram, the Pandyas of Madurai and, above all, the imperial Cholas of Thanjavur. The civilization runs from about 575, when the Pallavas and Pandyas revived, to the Delhi Sultanate's conquest of Madurai (1323). The Cholas at their peak (985–1120) also ruled northern Sri Lanka (993–1070) and parts of the Deccan plateau, and claimed the Maldives. The game's "Dravidians" comes from *dravida*, a Sanskrit name used above all for the Tamil country, later given to a language family; Tamil is the people's own name.
 
 ## Rise and height
 

@@ -2,7 +2,7 @@
 
 ## Who they were
 
-The codex's Turks are the Turkish sultanates of Anatolia and the Balkans: the Seljuk sultanate of Rum ("Rome", the Muslim name for Byzantine lands) and, above all, the Ottoman state, named after its founder Osman. They run from Manzikert (1071) to Mohács (1526), with an Ottoman core in 1389–1500. Rum's rulers were a branch of the Seljuks, Muslim Oghuz Turks; their Great Seljuk state in Iran belongs to the codex's Persians. The Ottomans called themselves Osmanlı; Europeans called both Turks, a name first borne by the Türks, whose steppe empire arose in Inner Asia in 552.
+The codex's Turks are the Turkish sultanates of Anatolia and the Balkans: the Seljuk sultanate of Rum ("Rome", the Muslim name for Byzantine lands) and, above all, the Ottoman state, named after its founder Osman. They run from Manzikert (1071) to Mohács (1526), with an Ottoman core in 1389–1500. Rum's rulers were a branch of the Seljuks, Muslim Oghuz Turks; their Great Seljuk state in Iran belongs to the codex's Persians. The Ottomans called themselves Osmanlı; Europeans called both Turks, a name first borne by the Türks (Göktürks), whose steppe empire arose in Inner Asia in 552.
 
 ## Rise and height
 

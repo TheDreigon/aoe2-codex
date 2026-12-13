@@ -2,7 +2,7 @@
 
 ## Who they were
 
-The codex's Koreans are the states of the Korean peninsula from about 500 to 1598, with their core before 1500: the "Three Kingdoms" of Goguryeo (which also ruled southern Manchuria), Baekje and Silla; Unified Silla (668–935); Goryeo (918–1392), which gave Korea its name; and early Joseon, to the end of the Imjin War (1592–98). English-language histories treat them all as Korean (Lee 1984; Seth 2010). The codex leaves out Balhae (698–926), a kingdom in Manchuria and the northern peninsula that claimed Goguryeo's heritage; many of its refugees joined Goryeo.
+The codex's Koreans are the states of the Korean peninsula from about 500 to 1598, with their core before 1500: the "Three Kingdoms" of Goguryeo (which also ruled southern Manchuria), Baekje and Silla; Unified Silla (668–935); Goryeo (918–1392), which gave Korea its name; and early Joseon, to the end of the Imjin War (1592–98). English-language histories treat them all as Korean (Lee 1984; Seth 2010). The codex leaves out Balhae (Chinese *Bohai*, 698–926), a kingdom in Manchuria and the northern peninsula that claimed Goguryeo's heritage; many of its refugees joined Goryeo.
 
 ## Rise and height
 

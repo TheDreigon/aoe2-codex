@@ -18,7 +18,7 @@ Abaoji had Han officials, but the two-branch government took shape under Taizong
 
 ## End and legacy
 
-In 1114 the Jurchens, a Manchurian people subject to the Liao, rebelled under Aguda, who in 1115 proclaimed the Jin ("Gold") dynasty, unrelated to the Later Jin. They took the Eastern Capital in 1116 and, allied with the Song from 1120, the other capitals; in 1125 they captured the last emperor, Tianzuo. Yelü Dashi, of the imperial clan, had broken with Tianzuo in 1124 and ridden west; the Qara Khitai, or Western Liao, that he founded in Central Asia fell to the Mongols in 1218 (Biran 2005). The Khitans' name lives on in "Cathay", medieval Europe's name for northern China, and in *Kitai*, Russian for China.
+In 1114 the Jurchens, a Manchurian people subject to the Liao, rebelled under Aguda, who in 1115 proclaimed the Jin ("Gold") dynasty, unrelated to Shi's Later Jin. They took the Eastern Capital in 1116 and, allied with the Song from 1120, the other capitals; in 1125 they captured the last emperor, Tianzuo. Yelü Dashi, of the imperial clan, had broken with Tianzuo in 1124 and ridden west; the Qara Khitai, or Western Liao, that he founded in Central Asia fell to the Mongols in 1218 (Biran 2005). The Khitans' name lives on in "Cathay", medieval Europe's name for northern China, and in *Kitai*, Russian for China.
 
 ## In the codex
 

@@ -2,7 +2,7 @@
 
 ## Who they were
 
-The codex's Poles represent the Polish duchy and kingdom under the Piast and Jagiellonian dynasties, from Mieszko I's baptism in 966 to 1500, with a focus on the kingdom reunited in 1320. Its heartlands were Greater Poland (Poznań, Gniezno) and Lesser Poland (Kraków), with Kuyavia, Sieradz and Łęczyca. Most Silesian dukes became Bohemian vassals from 1327; Red Ruthenia, around Lviv, was won in the 1340s and Royal Prussia, with Gdańsk, in 1454–66; Masovia's dukes were mostly crown vassals from 1351. The name is usually traced to the Polanie, "people of the fields".
+The codex's Poles represent the Polish duchy and kingdom under the Piast and Jagiellonian dynasties, from Mieszko I's baptism in 966 to 1500, with a focus on the kingdom reunited in 1320. Its heartlands were Greater Poland (Poznań, Gniezno) and Lesser Poland (Kraków), with Kuyavia, Sieradz and Łęczyca. Most Silesian dukes became Bohemian vassals from 1327; Red Ruthenia (Galicia), around Lviv, was won in the 1340s and Royal Prussia, with Gdańsk, in 1454–66; Masovia's dukes were mostly crown vassals from 1351. The name is usually traced to the Polanie, "people of the fields".
 
 ## Rise and height
 

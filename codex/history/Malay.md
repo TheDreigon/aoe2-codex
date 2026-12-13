@@ -16,7 +16,7 @@ Malacca's sea power rested on the Orang Laut ("sea people"), who patrolled the s
 
 The Straits states were entrepôts, where merchants of many lands traded. Ma Huan, who sailed with Zheng He's Ming fleets (1413–33), found Malacca's fields poor and its people living largely by fishing. Tomé Pires, a Portuguese official in Malacca from 1512, reported that 84 languages were spoken there. Four harbour masters (syahbandar), each serving a group of nations from Gujarat to China, received merchants and found them warehouses.
 
-In Buddhist Srivijaya, Yijing counted over a thousand monks in the capital and advised Chinese pilgrims bound for India to study there first. Atiśa, a Bengali monk who later taught in Tibet, studied in Suvarṇadvīpa ("the golden island"), probably Sumatra, in the early eleventh century. Ma Huan found Malacca's king and people Muslim. Along the trade routes through Pasai and Malacca, merchants and teachers carried Islam to north Java and on to the Moluccas (the Spice Islands), and Malay became the archipelago's language of Islam (Reid 1988–93; Andaya 2008).
+In Buddhist Srivijaya, Yijing counted over a thousand monks in the capital and advised Chinese pilgrims bound for India to study there first. Atisha, a Bengali monk who later taught in Tibet, studied in Suvarṇadvīpa ("the golden island"), probably Sumatra, in the early eleventh century. Ma Huan found Malacca's king and people Muslim. Along the trade routes through Pasai and Malacca, merchants and teachers carried Islam to north Java and on to the Moluccas (the Spice Islands), and Malay became the archipelago's language of Islam (Reid 1988–93; Andaya 2008).
 
 ## End and legacy
 
