@@ -10,6 +10,9 @@ The original game data is kept as it is; the reworked civilizations, the design 
 The site's historical mode is in [`historical/`](historical/); the original aoe2techtree pages stay at the root,
 in [`ror/`](ror/) and in [`chronicles/`](chronicles/).
 
+Current version: **1.0**, level 1 complete for all 52 civilizations in scope, each with a history text.
+See [`codex/CHANGELOG.md`](codex/CHANGELOG.md).
+
 ## What comes from aoe2techtree and what is new
 
 Everything that came from aoe2techtree is credited below ([Authors](#aoe2techtree)) and stays under its
