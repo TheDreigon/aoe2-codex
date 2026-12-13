@@ -9,7 +9,7 @@ ideas = [
   "N3: Reed rafts on the sacred lakes (Guatavita, Tota, Fúquene; the gold Muisca raft found at Pasca in 1969) instead of an ocean navy.",
   "N3: Salt cakes, cotton mantles and emeralds (Somondoco, Chivor) as distinct trade goods in a reworked Market.",
   "N3: Re-theme the Monastery as the sanctuaries of Sugamuxi and Guatavita with their jeques (chyquy), and Relics as the sanctuaries' holy objects, which drew the gold offerings (tunjos) of chiefs and pilgrims to the sanctuaries and sacred lakes (the N1 Relic-gold bonus is the stand-in).",
-  "N2: Güecha darts: Guecha Warriors and Skirmishers +1 range, +1 attack (analysis proposal), for the hand-thrown darts that the chroniclers give as the güechas' common weapon (Simón; Piedrahita). Whether the Muisca also used the spear-thrower (tiradera) is unverified (the Epítome's list of arms; Simón); if it is confirmed, sharing the existing Aztec Atlatl would be the alternative.",
+  "N2: Güecha darts: Guecha Warriors and Skirmishers +1 range, +1 attack (analysis proposal), for the commonest Muisca weapon in the chroniclers: light cane darts with points of hard palm wood, thrown with a spear-thrower (Epítome, ed. Jiménez de la Espada 1889, p. 96; Castellanos, Historia del Nuevo Reino de Granada, canto 1; Simón, part 2, noticia 4, ch. 17; Piedrahita, book 1, ch. 2). Castellanos, Simón and Piedrahita give the name tiradera to the dart, the Epítome to the thrower. With the spear-thrower confirmed, sharing the existing Aztec Atlatl is the alternative.",
   "N2: A bow line split from the Crossbowman (RULES section 10), so the Archer can improve without crossbows, although the bow was a secondary Muisca weapon beside darts and slings.",
   "N3: Assault mechanics (firing the palisaded enclosures, assault parties instead of the Petard) as the American alternative to siege engines (RULES section 10).",
 ]
@@ -31,7 +31,7 @@ entity = "The Muisca (muysca, ‘people’) chiefdoms: the zipazgo of Bacatá, t
 region = "Altiplano Cundiboyacense, Eastern Ranges of the Colombian Andes"
 window = "800–1540 (in one common periodisation, Early Muisca 800–1200 and Late Muisca 1200–1537; the core is the Late Muisca chiefdoms before c. 1500; Spanish conquest 1537–1540)"
 sources = [
-  "Epítome de la conquista del Nuevo Reino de Granada (attributed to Gonzalo Jiménez de Quesada, c. 1548–1550)",
+  "Epítome de la conquista del Nuevo Reino de Granada (attributed to Gonzalo Jiménez de Quesada, c. 1548–1550; ed. Marcos Jiménez de la Espada, Juan de Castellanos y su Historia del Nuevo Reino de Granada, 1889)",
   "Juan de Castellanos, Elegías de varones ilustres de Indias (Part I 1589; the Historia del Nuevo Reino de Granada, written c. 1600, published 1886)",
   "Pedro Simón, Noticias historiales (1626)",
   "Juan Rodríguez Freyle, El Carnero (1636–1638)",
@@ -43,6 +43,8 @@ sources = [
   "Sylvia Broadbent, ‘A prehistoric field system in Chibcha territory, Colombia’, Ñawpa Pacha 6 (1968)",
   "Lorena Rodríguez-Gallo, ‘Camellones e agricultura pré-hispânica na Sabana de Bogotá-Colômbia’, Estudos do Quaternário 18 (2018)",
   "María Luisa Rodríguez de Montes, ‘Los güechas o guechas en Cundinamarca’, Archivo de Filología Aragonesa 59–60 (2002–04)",
+  "Ezequiel Uricoechea, Gramática, vocabulario, catecismo i confesionario de la lengua chibcha (1871)",
+  "Manuel Alvar, Juan de Castellanos: tradición española y realidad americana (1972)",
 ]
 
 [[bonus]]
@@ -180,7 +182,7 @@ remove = [
 from = "Champi Scout"
 to = "Club Scout"
 level = 1
-basis = "Champi is the Quechua name of the Andean stone or bronze mace, and macana, the chroniclers' word for the Muisca clubs of hard palm wood, is Taíno: both are foreign to the Muisca. No muysccubun term for the club was found in the sources used (the colonial grammars and vocabularies of the language, c. 1612 and 1619, could not be checked), so a neutral English name is given. Decision: it is kept rather than the chroniclers' loanword ‘macana’, which would also have opened the Taíno ‘cacique’ to the Tupi."
+basis = "Champi is the Quechua name of the Andean stone or bronze mace, and macana, the chroniclers' word for the Muisca clubs of hard palm wood, is Taíno: both are foreign to the Muisca. A Muisca term is recorded: Uricoechea's Spanish–Muisca vocabulary, edited from two manuscript copies of a colonial dictionary that he took to be Bernardo de Lugo's, glosses ‘macana, arma para pelear’ as tamy xiquy (Uricoechea 1871, pp. xliii, xlix, 169), and Alvar gives the same Chibcha name for the macana (Alvar 1972, p. 253). That single gloss may be a description rather than a name (Uricoechea warns that the colonial vocabularies often explain rather than translate), so it is recorded here but not adopted: a neutral English name is given, flagged as a modern coinage (RULES 6.16.15). Decision: it is kept rather than the chroniclers' loanword ‘macana’, which would also have opened the Taíno ‘cacique’ to the Tupi."
 
 [[rename]]
 from = "Champi Runner"

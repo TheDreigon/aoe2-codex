@@ -52,6 +52,10 @@ sources = [
   "Ross Hassig, Trade, Tribute, and Transportation (1985)",
   "Elliot M. Abrams, How the Maya Built Their World: Energetics and Ancient Architecture (1994)",
   "Matthew Restall, Maya Conquistador (1998)",
+  "Calepino maya de Motul, attributed to Antonio de Ciudad Real (ed. René Acuña, 2001)",
+  "Alfredo Barrera Vásquez et al., Diccionario Maya Cordemex: maya-español, español-maya (1980)",
+  "David Bolles, Combined Dictionary-Concordance of the Yucatecan Mayan Language (FAMSI, 2001), for the Vienna dictionary (Bocabulario de Maya Than)",
+  "Sylvanus G. Morley, The Ancient Maya (1946)",
 ]
 
 [[bonus]]
@@ -140,7 +144,7 @@ effect = "Skirmishers fire an additional projectile"
 level = 1
 change = "kept"
 precedent = "Hul'che Javelineers (Mayans)"
-basis = "Hul'che (hulche) is the Yucatec Maya name of the spear-thrower: a Yucatec specimen in the Smithsonian is catalogued as ‘(Hulche) or spear-thrower (atlatl)’; the colonial dictionaries (the Calepino de Motul; the Diccionario Maya Cordemex, 1980) have not been checked. Warriors with atlatls and darts fill the carvings and murals of Terminal Classic and Early Postclassic Chichén Itzá (Temple of the Warriors), and the Spaniards met darts or javelins at Champotón in 1517 (Bernal Díaz). The extra projectile is an abstraction of dart volleys; the Aztec Atlatl gives range and attack instead (intended overlap, RULES 6.7). As a weapon tradition it is not a datable moment: it is a kept existing tech, held as a tech by the effect-size tie-break (RULES 6.2.4), a flagged fallback (RULES 6.16.19 b). Castle Age, before the Late Postclassic holkan of the Imperial tech (RULES 6.4)."
+basis = "The name is the game's. Modern scholarship uses hulche for the spear-thrower (Morley 1946, pp. 164–165, 240), and a Yucatec specimen in the Smithsonian is catalogued as ‘(Hulche) or spear-thrower (atlatl)’ (USNM E394428-0), but the colonial dictionaries do not give that sense: the Calepino de Motul (ed. Acuña 2001, pp. 44, 261–262) has no hulche (its hul is, among other senses, to shoot an arrow, and ah hul te a lance or lance-bearer), and the Diccionario Maya Cordemex (1980, pp. 242–243), which compiles them, glosses hulche' as ‘to poke with a stick’ (hurgar con palo) and lists it among the words for a dart (dardo), although the Vienna dictionary it cites for that sense has only hul te, nab te and xol che under Dardo (f. 62r, as transcribed by Bolles 2001). Warriors with atlatls and darts fill the carvings and murals of Terminal Classic and Early Postclassic Chichén Itzá (Temple of the Warriors), and the Spaniards met darts or javelins at Champotón in 1517 (Bernal Díaz). The extra projectile is an abstraction of dart volleys; the Aztec Atlatl gives range and attack instead (intended overlap, RULES 6.7). As a weapon tradition it is not a datable moment: it is a kept existing tech, held as a tech by the effect-size tie-break (RULES 6.2.4), a flagged fallback (RULES 6.16.19 b). Castle Age, before the Late Postclassic holkan of the Imperial tech (RULES 6.4)."
 relevance = "Before the bow prevailed, the atlatl was, with the spear, the weapon of Maya war imagery, culminating in the warrior art of Chichén Itzá, the leading power of northern Yucatán in the Terminal Classic (c. 850–1000): it carries the earlier half of the window, as the archer bonus carries the Postclassic."
 contested = "Classic images of the atlatl often show Teotihuacan-style warriors (Tikal Stela 31, 445), before the time window."
 
